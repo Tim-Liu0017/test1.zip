@@ -1,0 +1,13 @@
+data 
+output
+__pycache__
+
+.vscode
+
+*log
+logs
+
+tmp
+test
+
+*.png
